@@ -1,0 +1,12 @@
+.container {
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+    gap: 20px;
+    color: white;
+}
+
+.color-info {
+    font-weight: bold;
+    font-size: 3rem;
+}
