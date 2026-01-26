@@ -1,0 +1,29 @@
+.load-more-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 30px;
+}
+
+.product {
+    padding: 20px;
+    border: 1px solid black;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.product img {
+    width: 200px;
+    height: 200px
+}
