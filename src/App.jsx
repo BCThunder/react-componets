@@ -8,6 +8,7 @@ import ImageSlider from "./components/image-slider/image-slider.jsx";
 import LoadMoreButton from "./components/load-more-button/load-more-button.jsx";
 import TreeView from "./components/tree-view/tree-view.jsx";
 import Menu from "./components/tree-view/data.js"
+import QRCodeGenerator from './components/qr-code-generator/qr-code-generator.jsx';
 
 function App() {
   return (
@@ -21,7 +22,8 @@ function App() {
         page={"1"}
       /> */}
       {/* <LoadMoreButton /> */}
-      <TreeView menus={Menu} />
+      {/* <TreeView menus={Menu} /> */}
+      <QRCodeGenerator />
     </div>
   )
 }
