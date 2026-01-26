@@ -5,7 +5,9 @@ import Accordian from "./components/accordion/accordian.jsx";
 import RandomColorGenerator from "./components/random-color-generator/random-color-generators.jsx";
 import StarRating from "./components/star-rating/star.jsx";
 import ImageSlider from "./components/image-slider/image-slider.jsx";
-import LoadMoreButton from "./components/load-more-button/load-more-button.jsx"
+import LoadMoreButton from "./components/load-more-button/load-more-button.jsx";
+import TreeView from "./components/tree-view/tree-view.jsx";
+import Menu from "./components/tree-view/data.js"
 
 function App() {
   return (
@@ -18,7 +20,8 @@ function App() {
         limit={"5"}
         page={"1"}
       /> */}
-      <LoadMoreButton />
+      {/* <LoadMoreButton /> */}
+      <TreeView menus={Menu} />
     </div>
   )
 }
