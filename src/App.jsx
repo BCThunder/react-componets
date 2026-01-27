@@ -9,6 +9,7 @@ import LoadMoreButton from "./components/load-more-button/load-more-button.jsx";
 import TreeView from "./components/tree-view/tree-view.jsx";
 import Menu from "./components/tree-view/data.js"
 import QRCodeGenerator from './components/qr-code-generator/qr-code-generator.jsx';
+import LightDarkModeToggle from './components/light-dark-mode/light-dark-mode-toggle.jsx';
 
 function App() {
   return (
@@ -23,7 +24,8 @@ function App() {
       /> */}
       {/* <LoadMoreButton /> */}
       {/* <TreeView menus={Menu} /> */}
-      <QRCodeGenerator />
+      {/* <QRCodeGenerator /> */}
+      <LightDarkModeToggle />
     </div>
   )
 }
