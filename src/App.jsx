@@ -10,6 +10,7 @@ import TreeView from "./components/tree-view/tree-view.jsx";
 import Menu from "./components/tree-view/data.js"
 import QRCodeGenerator from './components/qr-code-generator/qr-code-generator.jsx';
 import LightDarkModeToggle from './components/light-dark-mode/light-dark-mode-toggle.jsx';
+import ScrollIndicator from './components/scroll-indicator/scroll-indicator.jsx';
 
 function App() {
   return (
@@ -25,7 +26,8 @@ function App() {
       {/* <LoadMoreButton /> */}
       {/* <TreeView menus={Menu} /> */}
       {/* <QRCodeGenerator /> */}
-      <LightDarkModeToggle />
+      {/* <LightDarkModeToggle /> */}
+      <ScrollIndicator url='https://dummyjson.com/products?limit=100' />
     </div>
   )
 }
