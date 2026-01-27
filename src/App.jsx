@@ -13,6 +13,7 @@ import LightDarkModeToggle from './components/light-dark-mode/light-dark-mode-to
 import ScrollIndicator from './components/scroll-indicator/scroll-indicator.jsx';
 import TabTester from './components/tabs/tab-test.jsx';
 import ModalTester from './components/modal/modal-test.jsx';
+import GithubProfileFinder from './components/github-profile-finder/github-profile-finder.jsx';
 
 function App() {
   return (
@@ -31,7 +32,8 @@ function App() {
       {/* <LightDarkModeToggle /> */}
       {/* <ScrollIndicator url='https://dummyjson.com/products?limit=100' /> */}
       {/* <TabTester /> */}
-      <ModalTester />
+      {/* <ModalTester /> */}
+      <GithubProfileFinder />
     </div>
   )
 }
