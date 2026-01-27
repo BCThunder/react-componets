@@ -12,6 +12,7 @@ import QRCodeGenerator from './components/qr-code-generator/qr-code-generator.js
 import LightDarkModeToggle from './components/light-dark-mode/light-dark-mode-toggle.jsx';
 import ScrollIndicator from './components/scroll-indicator/scroll-indicator.jsx';
 import TabTester from './components/tabs/tab-test.jsx';
+import ModalTester from './components/modal/modal-test.jsx';
 
 function App() {
   return (
@@ -29,7 +30,8 @@ function App() {
       {/* <QRCodeGenerator /> */}
       {/* <LightDarkModeToggle /> */}
       {/* <ScrollIndicator url='https://dummyjson.com/products?limit=100' /> */}
-      <TabTester />
+      {/* <TabTester /> */}
+      <ModalTester />
     </div>
   )
 }
