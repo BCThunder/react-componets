@@ -14,6 +14,7 @@ import ScrollIndicator from './components/scroll-indicator/scroll-indicator.jsx'
 import TabTester from './components/tabs/tab-test.jsx';
 import ModalTester from './components/modal/modal-test.jsx';
 import GithubProfileFinder from './components/github-profile-finder/github-profile-finder.jsx';
+import Autocomplete from './components/autocomplete/autocomplete.jsx';
 
 function App() {
   return (
@@ -33,7 +34,8 @@ function App() {
       {/* <ScrollIndicator url='https://dummyjson.com/products?limit=100' /> */}
       {/* <TabTester /> */}
       {/* <ModalTester /> */}
-      <GithubProfileFinder />
+      {/* <GithubProfileFinder /> */}
+      <Autocomplete />
     </div>
   )
 }
