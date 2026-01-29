@@ -15,6 +15,7 @@ import TabTester from './components/tabs/tab-test.jsx';
 import ModalTester from './components/modal/modal-test.jsx';
 import GithubProfileFinder from './components/github-profile-finder/github-profile-finder.jsx';
 import Autocomplete from './components/autocomplete/autocomplete.jsx';
+import TicTacToe from './components/tic-tac-toe/tic-tac-toe.jsx';
 
 function App() {
   return (
@@ -35,7 +36,8 @@ function App() {
       {/* <TabTester /> */}
       {/* <ModalTester /> */}
       {/* <GithubProfileFinder /> */}
-      <Autocomplete />
+      {/* <Autocomplete /> */}
+      <TicTacToe />
     </div>
   )
 }
